@@ -1,0 +1,20 @@
+{
+  "name": "simpy",
+  "package": "simpy",
+  "version": "1.0.0",
+  "title": "مكتبة simpy — محاكاة الأحداث المتقطعة للغة APL",
+  "description": "محاكاة الأحداث المتقطعة. كلمات عربية للغة APL تلف حزمة simpy.",
+  "entry": "simpy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "simpy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "simpy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-simpy"
+}
